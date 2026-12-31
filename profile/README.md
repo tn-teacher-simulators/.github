@@ -4,6 +4,14 @@
 
 ஒருங்கிணைப்பு: **P.MuthuKumar, GGHSS, Pochampalli, Krishnagiri**
 
+## 📋 அனைத்துப் பாடங்களின் பட்டியல் — ஒரே இடத்தில்
+
+👉 **[https://tn-teacher-simulators.github.io/](https://tn-teacher-simulators.github.io/)**
+
+ஐந்து பாடங்களிலும் ஆசிரியர்கள் சமர்ப்பித்த **அனைத்துச் சிம்முலேட்டர்களும் ஒரே பட்டியலில்** — **பாடத் தலைப்பு · ஆசிரியர் பெயர் · சிம்முலேசன் இணைப்பு · மதிப்பெண்** (ஆசிரியர் மதிப்பீட்டு சராசரி, தரவரிசை, பரிசு). தேடல் / பாடம் / ஆசிரியர் வடிகட்டி மற்றும் வரிசைப்படுத்தல் உண்டு.
+
+ஒவ்வொரு பாட gallery-யிலும் **🃏 அட்டைகள் ⇄ 📋 பட்டியல்** மாற்றி உள்ளது — அந்தப் பாடத்தின் அனைத்து ஆசிரியர்கள், சிம்முலேட்டர்கள், மதிப்பெண்களை அட்டவணையாகப் பார்க்கலாம். பட்டியலிலிருந்தே **⭐ மதிப்பிடு** / **▶ இயக்கு** / **🎓 சான்றிதழ்** இணைப்புகள் வேலை செய்யும்.
+
 ## 📚 தலைப்புகள் (Repositories)
 
 | தலைப்பு | Gallery (Live) | Repository |
@@ -41,6 +49,7 @@
 
 ## 🧪 இப்போது உள்ள மாதிரி சிம்முலேட்டர்கள்
 
+- அனைத்தும் ஒரே பட்டியலில்: [ஆசிரியர் சிம்முலேட்டர்கள் — அனைத்துப் பாடங்களின் பட்டியல்](https://tn-teacher-simulators.github.io/)
 - OOPs: [Class & Object](https://tn-teacher-simulators.github.io/oops/submissions/oops/muthukumar-class-object/)
 - Database: [Database Types](https://tn-teacher-simulators.github.io/database/submissions/database/muthukumar-database/)
 - SQL: [SQL Lesson 12](https://tn-teacher-simulators.github.io/sql-lesson-12/submissions/sql-lesson-12/muthukumar-sql-lesson12/)
