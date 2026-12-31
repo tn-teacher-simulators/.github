@@ -11,6 +11,8 @@
 | பொருள் நோக்கு நிரலாக்கம் (OOPs) | [oops gallery](https://tn-teacher-simulators.github.io/oops/) | [oops](https://github.com/tn-teacher-simulators/oops) |
 | தரவுத்தளம் (Database) | [database gallery](https://tn-teacher-simulators.github.io/database/) | [database](https://github.com/tn-teacher-simulators/database) |
 | SQL — Lesson 12 | [sql-lesson-12 gallery](https://tn-teacher-simulators.github.io/sql-lesson-12/) | [sql-lesson-12](https://github.com/tn-teacher-simulators/sql-lesson-12) |
+| Python with CSV | [python-with-csv gallery](https://tn-teacher-simulators.github.io/python-with-csv/) | [python-with-csv](https://github.com/tn-teacher-simulators/python-with-csv) |
+| Python with C++ | [python-with-cpp gallery](https://tn-teacher-simulators.github.io/python-with-cpp/) | [python-with-cpp](https://github.com/tn-teacher-simulators/python-with-cpp) |
 
 ## 🚀 ஆசிரியர்கள் எப்படிச் சமர்ப்பிப்பது?
 
@@ -38,6 +40,8 @@
 - OOPs: [Class & Object](https://tn-teacher-simulators.github.io/oops/submissions/oops/muthukumar-class-object/)
 - Database: [Database Types](https://tn-teacher-simulators.github.io/database/submissions/database/muthukumar-database/)
 - SQL: [SQL Lesson 12](https://tn-teacher-simulators.github.io/sql-lesson-12/submissions/sql-lesson-12/muthukumar-sql-lesson12/)
+- Python with CSV: [CSV File Handling](https://tn-teacher-simulators.github.io/python-with-csv/submissions/python-with-csv/muthukumar-python-csv/)
+- Python with C++: [Python vs C++ ஒப்பீடு](https://tn-teacher-simulators.github.io/python-with-cpp/submissions/python-with-cpp/muthukumar-python-cpp/)
 
 ---
 
